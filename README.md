@@ -35,4 +35,6 @@ Para mantener el proyecto ligero y veloz, se utilizó un stack de **Vanilla Web 
 ├── index.html    # Estructura principal de la app
 ├── styles.css    # Estilos, variables y animaciones
 ├── main.js      # Lógica, manejo de eventos y renderizado
-└── README.md     # Documentación del proyecto
+└── README.md     # Documentación del pr
+
+esta es mi primera contribución para github
